@@ -223,5 +223,106 @@
       }
     ],
     "mfg_date": "2026-11-16"
+  },
+  {
+    "id": "26120121427",
+    "brand": "호두아이",
+    "name": "호두아이.베베래빗레깅스",
+    "price_sale": 12800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1201/mo1201-061.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1201/mo1201-061.jpg"
+    ],
+    "colors": [
+      {
+        "name": "크림",
+        "add_price": 0
+      },
+      {
+        "name": "네이비",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-01"
+  },
+  {
+    "id": "26120121428",
+    "brand": "호두아이",
+    "name": "호두아이.베베래빗원피스",
+    "price_sale": 24000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1201/mo1201-062.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1201/mo1201-062.jpg"
+    ],
+    "colors": [
+      {
+        "name": "크림",
+        "add_price": 0
+      },
+      {
+        "name": "네이비",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-01"
+  },
+  {
+    "id": "26120121429",
+    "brand": "호두아이",
+    "name": "호두아이.베베빠방이실내복",
+    "price_sale": 20800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1201/mo1201-063.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1201/mo1201-063.jpg"
+    ],
+    "colors": [
+      {
+        "name": "크림",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-01"
   }
 ]
