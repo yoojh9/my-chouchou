@@ -1554,5 +1554,37 @@
       }
     ],
     "mfg_date": "2026-11-23"
+  },
+  {
+    "id": "26120321621",
+    "brand": "슈크림",
+    "name": "슈크림.단가라머플러",
+    "price_sale": 14400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1203/mo1203-055.jpg",
+    "colors": [
+      {
+        "name": "핑크",
+        "add_price": 0
+      },
+      {
+        "name": "소라",
+        "add_price": 0
+      },
+      {
+        "name": "브라운",
+        "add_price": 0
+      },
+      {
+        "name": "그레이",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(14X115)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-03"
   }
 ]

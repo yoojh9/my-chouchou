@@ -2446,5 +2446,129 @@
       }
     ],
     "mfg_date": "2026-10-19"
+  },
+  {
+    "id": "26120321567",
+    "brand": "칩",
+    "name": "칩.산타맨투맨",
+    "price_sale": 27200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1203/mo1203-001.jpg",
+    "colors": [
+      {
+        "name": "레드",
+        "add_price": 0
+      },
+      {
+        "name": "백메란지",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "1",
+        "add_price": 0
+      },
+      {
+        "name": "2",
+        "add_price": 0
+      },
+      {
+        "name": "3",
+        "add_price": 0
+      },
+      {
+        "name": "4",
+        "add_price": 0
+      },
+      {
+        "name": "5",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-03"
+  },
+  {
+    "id": "26120321568",
+    "brand": "칩",
+    "name": "칩.은하수블루머",
+    "price_sale": 19200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1203/mo1203-002.jpg",
+    "colors": [
+      {
+        "name": "블랙",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "1",
+        "add_price": 0
+      },
+      {
+        "name": "2",
+        "add_price": 0
+      },
+      {
+        "name": "3",
+        "add_price": 0
+      },
+      {
+        "name": "4",
+        "add_price": 0
+      },
+      {
+        "name": "5",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-03"
+  },
+  {
+    "id": "26120321569",
+    "brand": "칩",
+    "name": "칩.방울방울보넷",
+    "price_sale": 16000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1203/mo1203-003.jpg",
+    "colors": [
+      {
+        "name": "레드",
+        "add_price": 0
+      },
+      {
+        "name": "브라운",
+        "add_price": 0
+      },
+      {
+        "name": "블랙",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-03"
+  },
+  {
+    "id": "26120321570",
+    "brand": "칩",
+    "name": "칩.반짝방울보넷",
+    "price_sale": 16000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1203/mo1203-004.jpg",
+    "colors": [
+      {
+        "name": "블랙",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-03"
   }
 ]
