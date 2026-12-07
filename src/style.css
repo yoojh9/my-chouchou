@@ -1378,6 +1378,40 @@ html, body {
   margin-top: 3px;
 }
 
+/* 옵션 글자 + "옵션 변경" 버튼 한 줄 */
+.cart-item__options {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 3px;
+}
+
+.cart-item__options .cart-item__meta {
+  flex: 1;
+  min-width: 0;
+  margin-top: 0;
+}
+
+.cart-item__edit {
+  flex-shrink: 0;
+  min-height: 28px;
+  padding: 0 10px;
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: inherit;
+  letter-spacing: -0.1px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cart-item__edit:active {
+  background: var(--muted);
+}
+
 .cart-item__price {
   font-size: 14px;
   font-weight: 700;
@@ -1462,6 +1496,124 @@ html, body {
 
 .cart-clear-btn:active {
   opacity: 0.85;
+}
+
+/* ── 옵션 변경 창 (장바구니 위로 아래에서 올라온다) ── */
+.option-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(20, 18, 16, 0.5);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  animation: option-sheet-fade 0.2s ease;
+}
+
+.option-sheet__panel {
+  width: 100%;
+  max-width: var(--max-width);
+  max-height: 85vh;
+  max-height: 85dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  background: var(--white);
+  border-radius: 16px 16px 0 0;
+  padding: 18px 18px calc(18px + env(safe-area-inset-bottom));
+  animation: option-sheet-rise 0.22s ease;
+  outline: none;
+}
+
+@keyframes option-sheet-fade {
+  from { opacity: 0; }
+}
+
+@keyframes option-sheet-rise {
+  from { transform: translateY(24px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .option-sheet,
+  .option-sheet__panel {
+    animation: none;
+  }
+}
+
+.option-sheet__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.option-sheet__title {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+}
+
+.option-sheet__close {
+  background: none;
+  border: none;
+  color: var(--gray);
+  font-size: 16px;
+  font-family: inherit;
+  line-height: 1;
+  cursor: pointer;
+  padding: 8px;
+  margin: -8px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.option-sheet__brand {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.option-sheet__name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.1px;
+}
+
+.option-sheet__status {
+  padding: 36px 0 30px;
+  text-align: center;
+  color: var(--gray);
+  font-size: 13px;
+}
+
+.option-sheet__note {
+  margin-top: 16px;
+  padding: 9px 12px;
+  background: var(--accent-bg);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.option-sheet__total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18px;
+  font-size: 13px;
+}
+
+.option-sheet__qty {
+  color: var(--gray);
+}
+
+.option-sheet__price {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
 }
 
 /* ── Infinite scroll sentinel ── */

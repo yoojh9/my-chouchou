@@ -1,4 +1,5 @@
-import { addToCart, updateCartBadge, relabelCartSizes } from "../cart.js";
+import { addToCart, updateCartBadge } from "../cart.js";
+import { colorTagsHTML, sizeTagsHTML, relabelLegacyCartSizes, toCartItem } from "../productOptions.js";
 import { openOverlay, closeOverlay } from "../overlay.js";
 import { escapeHtml } from "../escape.js";
 import { isSearchActive } from "./home.js";
@@ -32,7 +33,8 @@ function openLightbox(imgSrc, tappedAt) {
     lightboxClosedAt = closedAt;
     closeOverlay();
   });
-  openOverlay(overlay);
+  // 창이 떠 있는 동안은 뒤 화면을 쓸 수 없고 이 창에는 누를 버튼이 없으므로, 키보드로는 Esc 로 닫는다
+  openOverlay(overlay, { closeOnEscape: true });
 }
 
 function detailImageHTML(url, idx) {
@@ -57,66 +59,6 @@ function attachImageSkeletonCleanup(container) {
       img.closest("[data-img-wrap]").classList.remove("skeleton");
     }
   });
-}
-
-function colorTagsHTML(colors) {
-  if (!colors || !colors.length) return "";
-  const tags = colors
-    .map((c) => {
-      const badge = c.add_price > 0
-        ? `<span class="option-chip__badge">+${Math.round(c.add_price * 1.6).toLocaleString()}원</span>`
-        : "";
-      return `<button class="product-detail__color-tag" data-color="${escapeHtml(c.name)}" data-add-price="${Number(c.add_price) || 0}"><span class="option-chip__name">${escapeHtml(c.name)}</span>${badge}</button>`;
-    })
-    .join("");
-  return `
-    <div class="product-detail__option-block product-detail__colors-section">
-      <div class="product-detail__option-label"><span>색상</span></div>
-      <div class="product-detail__option-chips">${tags}</div>
-    </div>`;
-}
-
-// 장바구니·주문서에 적는 사이즈 표기. 보통은 사이즈 이름 그대로다.
-// 한 상품에 같은 이름의 사이즈가 추가금만 다르게 두 번 있으면(예: "5"와 "5 +4,800원") 이름만으로는
-// 장바구니에서 한 줄로 합쳐져 가격이 틀어지므로, 추가금이 붙은 쪽에 "5 (+4,800원)"처럼 금액을 붙여 구분한다.
-// (validate_price.py의 size_options와 같은 규칙)
-function cartSizeLabel(s, sizes) {
-  const duplicated = sizes.filter((o) => o.name === s.name).length > 1;
-  if (!duplicated || !(s.add_price > 0)) return s.name;
-  return `${s.name} (+${Math.round(s.add_price * 1.6).toLocaleString("ko-KR")}원)`;
-}
-
-// cartSizeLabel이 생기기 전에 담아 둔 장바구니 정리.
-// 그때는 추가금이 붙은 "5"도 그냥 "5"로 적혀 있어, 이제 추가금 없는 "5"를 담으면 그 줄에 합쳐진다.
-// 담긴 줄의 추가금으로 어느 "5"였는지 가려 표기를 바로잡는다. 같은 이름 사이즈가 없는 보통 상품은 건드리지 않는다
-function relabelLegacyCartSizes(product) {
-  const sizes = product.sizes || [];
-  if (new Set(sizes.map((s) => s.name)).size === sizes.length) return;
-  const colors = product.colors || [];
-  relabelCartSizes(String(product.id), (item) => {
-    const color = colors.find((c) => c.name === item.selectedColor);
-    const sizeAdd = (item.addPrice || 0) - ((color && color.add_price) || 0);
-    const match = sizes.find((s) => s.name === item.size && (s.add_price || 0) === sizeAdd);
-    return match ? cartSizeLabel(match, sizes) : null;
-  });
-}
-
-function sizeTagsHTML(sizes) {
-  if (!sizes || !sizes.length) return "";
-  const tags = sizes
-    .map((s) => {
-      const extraClass = s.add_price > 0 ? " product-detail__size-tag--extra" : "";
-      const badge = s.add_price > 0
-        ? `<span class="option-chip__badge">+${Math.round(s.add_price * 1.6).toLocaleString()}원</span>`
-        : "";
-      return `<button class="product-detail__size-tag${extraClass}" data-size="${escapeHtml(cartSizeLabel(s, sizes))}" data-add-price="${Number(s.add_price) || 0}"><span class="option-chip__name">${escapeHtml(s.name)}</span>${badge}</button>`;
-    })
-    .join("");
-  return `
-    <div class="product-detail__option-block">
-      <div class="product-detail__option-label"><span>사이즈</span></div>
-      <div class="product-detail__option-chips">${tags}</div>
-    </div>`;
 }
 
 // "장바구니 담기"를 빠르게 두 번 누르면(더블탭) 수량이 두 배로 담긴다. 방금 담은 직후의 탭은 무시한다
@@ -349,17 +291,12 @@ export async function renderProduct(app, brandId, productId, backHash, onBack) {
       const tooSoon = tappedAt - lastAddAt < ADD_TAP_GUARD_MS;
       lastAddAt = tappedAt;
       if (tooSoon) return;
-      const result = addToCart({
-        id: String(product.id),
-        brand: brandId,
-        name: product.name.replace(".", " "),
-        selectedColor: selectedColor || "",
-        size: selectedSize || "FREE",
+      const result = addToCart(toCartItem(product, brandId, {
+        color: selectedColor,
+        size: selectedSize,
         addPrice: totalAddPrice(),
-        basePrice: product.price_sale,
         quantity,
-        thumbnail_url: product.thumbnail_url || "",
-      });
+      }));
       if (result === 'added') {
         cartBtn.textContent = "담겼어요 ✓";
       } else {

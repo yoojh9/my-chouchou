@@ -96,7 +96,7 @@ export function addToCart(item) {
 }
 
 // 장바구니에 담긴 한 상품(id)의 사이즈 표기를 고친다. fix(item)이 새 표기를 돌려주면 그것으로 바꾸고,
-// 바꾼 결과 같은 줄(id·사이즈·색상)이 둘이 되면 수량을 합쳐 한 줄로 만든다
+// 바꾼 결과 같은 줄(id·사이즈·색상)이 둘이 되면 수량을 합쳐 한 줄로 만든다. 바꾼 것이 있으면 true
 export function relabelCartSizes(id, fix) {
   const cart = getCart()
   let changed = false
@@ -108,7 +108,7 @@ export function relabelCartSizes(id, fix) {
       changed = true
     }
   }
-  if (!changed) return
+  if (!changed) return false
   const merged = []
   for (const item of cart) {
     const same = merged.find(c => c.id === item.id && c.size === item.size && c.selectedColor === item.selectedColor)
@@ -116,6 +116,7 @@ export function relabelCartSizes(id, fix) {
     else merged.push(item)
   }
   saveCart(merged)
+  return true
 }
 
 export function removeFromCart(id, size, color) {
@@ -136,6 +137,29 @@ export function updateCartItemQty(id, size, color, qty) {
     item.quantity = qty
     saveCart(cart)
   }
+}
+
+// 장바구니 한 줄(id·사이즈·색상)을 next 로 바꾼다 (옵션 변경). 수량과 자리는 그대로 둔다.
+// 바꾼 결과가 이미 담긴 다른 줄과 같으면 그 줄을 없애고 수량을 이 줄에 합친다.
+// 바꿀 줄이 없으면(다른 탭에서 지운 경우 등) 아무것도 하지 않고 false
+export function replaceCartItem(id, size, color, next) {
+  const cart = getCart()
+  const index = cart.findIndex(c => c.id === id && c.size === size && c.selectedColor === color)
+  if (index === -1) return false
+  const replaced = { ...next, quantity: cart[index].quantity }
+  const result = []
+  cart.forEach((c, i) => {
+    if (i === index) result.push(replaced)
+    else if (c.id === replaced.id && c.size === replaced.size && c.selectedColor === replaced.selectedColor) replaced.quantity += c.quantity
+    else result.push(c)
+  })
+  saveCart(result)
+  return true
+}
+
+// 한 개 값: 추가금에는 1.6배를 곱한다
+export function itemPrice(item) {
+  return item.basePrice + Math.round(item.addPrice * 1.6)
 }
 
 export function getCartCount() {

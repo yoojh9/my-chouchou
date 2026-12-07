@@ -1,4 +1,5 @@
-import { getCart, removeFromCart, updateCartItemQty, updateCartBadge, clearCart, getSource } from '../cart.js'
+import { getCart, removeFromCart, updateCartItemQty, updateCartBadge, clearCart, getSource, itemPrice } from '../cart.js'
+import { openOptionSheet } from '../optionSheet.js'
 import { escapeHtml, isBrandId } from '../escape.js'
 import { backOr } from '../overlay.js'
 
@@ -19,10 +20,6 @@ let renderedSoldoutKey = ''
 
 function soldoutKey(cart) {
   return cart.map(item => (isSoldout(item) ? 1 : 0)).join('')
-}
-
-function itemPrice(item) {
-  return item.basePrice + Math.round(item.addPrice * 1.6)
 }
 
 function formatPrice(n) {
@@ -73,7 +70,10 @@ function renderContent(app) {
         <div class="cart-item__info">
           <div class="cart-item__brand">${escapeHtml(item.brand)}</div>
           <div class="cart-item__name">${escapeHtml(item.name.replace('(세일) ', ''))}${tag}</div>
-          ${meta ? `<div class="cart-item__meta">${meta}</div>` : ''}
+          ${meta || href ? `<div class="cart-item__options">
+            <div class="cart-item__meta">${meta}</div>
+            ${href ? `<button class="cart-item__edit" data-id="${id}" data-size="${size}" data-color="${color}">옵션 변경</button>` : ''}
+          </div>` : ''}
           <div class="cart-item__bottom">
             <div class="qty-stepper qty-stepper--sm">
               <button class="qty-stepper__btn" data-id="${id}" data-size="${size}" data-color="${color}" data-delta="-1">−</button>
@@ -117,6 +117,27 @@ async function refreshSoldout(app) {
 
 function handleClick(app, onOpenProduct) {
   return e => {
+    const editBtn = e.target.closest('.cart-item__edit')
+    if (editBtn) {
+      const { id, size, color } = editBtn.dataset
+      openOptionSheet({ id, size, color }, {
+        tappedAt: e.timeStamp || performance.now(),
+        // 창이 장바구니를 바꿨을 때 (옵션 변경, 옛 사이즈 표기 정리, 다른 탭에서 지워진 줄)
+        onChange: changed => {
+          const content = document.getElementById('cart-content')
+          if (!content) return
+          updateCartBadge()
+          renderContent(app)
+          // 다시 그리면 눌렀던 "옵션 변경" 버튼이 사라져 키보드 초점이 페이지 맨 위로 돌아간다. 바뀐 줄의 버튼으로 옮긴다
+          if (!changed) return
+          const btn = [...content.querySelectorAll('.cart-item__edit')]
+            .find(b => b.dataset.id === changed.id && b.dataset.size === changed.size && b.dataset.color === changed.color)
+          if (btn) btn.focus({ preventScroll: true })
+        },
+      })
+      return
+    }
+
     const removeBtn = e.target.closest('.cart-item__remove')
     if (removeBtn) {
       removeFromCart(removeBtn.dataset.id, removeBtn.dataset.size, removeBtn.dataset.color)
