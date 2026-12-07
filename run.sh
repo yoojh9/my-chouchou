@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 echo
 echo "====================="
 echo
-python3 convert_excel.py data/page_crawl_2026-12-03.xlsx --clean-thumbnails --duplicate never
+python3 convert_excel.py data/page_crawl_2026-12-03.xlsx --clean-thumbnails --duplicate refresh
 echo
 echo "====================="
 echo

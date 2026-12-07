@@ -3,6 +3,9 @@ dist/
 .DS_Store
 __pycache__/
 public/data/**/*.migrated
+# 변환 스크립트가 쓰는 임시 파일 (쓰는 도중 강제 종료되면 남을 수 있다. 다음 실행 때 덮어쓴다)
+public/data/**/*.tmp
+/deleted_products.json.tmp
 
 # 엑셀 원본 및 변환 스크립트 (로컬 전용)
 /data/

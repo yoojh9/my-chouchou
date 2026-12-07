@@ -9,11 +9,13 @@
   - CDN 반영 지연·일시 오류(503 등)가 있어, 안 맞는 파일은 잠시 뒤 다시 확인한다
   - brands.json 기준 신규 브랜드(상품 수)와 빠진 브랜드(원인: 상품 제조일)를 보여준다
   - 불일치가 남으면 종료 코드 1
+  - 커밋을 찾지 못하면 종료 코드 2. 바뀐 public/ 파일이 없으면(코드만 바뀐 커밋) 비교하지 않았다고 알린다
 
 push_and_deploy.sh가 배포 완료 뒤 자동으로 실행한다.
 """
 
 import hashlib
+import http.client
 import json
 import subprocess
 import sys
@@ -37,14 +39,21 @@ def load_json(ref, path):
 
 
 def changed_public_files(prev, head):
-    out = git('diff', '--name-status', '-z', f'{prev}..{head}').stdout.decode()
+    r = git('diff', '--name-status', '-z', f'{prev}..{head}')
+    if r.returncode != 0:
+        # 없는 커밋이면 git이 실패한다. 그대로 두면 "바뀐 파일 0개"로 보여 확인이 끝난 것처럼 된다
+        print(f'❌ 커밋을 비교하지 못했습니다 ({prev[:7]}..{head[:7]}): {r.stderr.decode().strip()}')
+        sys.exit(2)
+    out = r.stdout.decode()
     parts = out.split('\0')
     items = []
     i = 0
     while i < len(parts) - 1:
         status, path = parts[i], parts[i + 1]
         i += 2
-        if status.startswith('R'):  # 이름 변경은 새 경로가 한 칸 더 온다
+        if status.startswith('R'):  # 이름 변경은 새 경로가 한 칸 더 온다. 옛 경로는 라이브에서 사라져야 한다
+            if path.startswith('public/'):
+                items.append(('D', path))
             path = parts[i]
             i += 1
         if path.startswith('public/'):
@@ -60,6 +69,9 @@ def is_live(status, path, head):
         data, code = None, e.code
     except urllib.error.URLError as e:
         data, code = None, str(e.reason)
+    except (OSError, http.client.HTTPException) as e:
+        # 내려받는 도중 끊기거나 시간 초과가 나면 여기로 온다. 멈추지 않고 불일치로 보고 다시 확인한다
+        data, code = None, f'{type(e).__name__}: {e}'
     if status == 'D':
         return code == 404, code
     local = git('show', f'{head}:{path}').stdout
@@ -67,7 +79,11 @@ def is_live(status, path, head):
 
 
 def check_files(prev, head):
+    """바뀐 public/ 파일이 라이브와 모두 같으면 True, 다르면 False, 비교할 파일이 없으면 None."""
     items = changed_public_files(prev, head)
+    if not items:
+        print('▶ public 파일 0개: 이 커밋 범위에는 바뀐 public/ 파일이 없습니다')
+        return None
     pending = items
     codes = {}
     for attempt in range(RETRIES + 1):
@@ -128,11 +144,14 @@ def main():
     print(f'▶ 라이브 검증: {prev[:7]}..{head[:7]}')
     ok = check_files(prev, head)
     report_brands(prev, head)
-    if ok:
+    if ok is None:
+        # 화면 코드(src/)만 바뀐 커밋은 빌드 결과물이라 여기서 비교할 수 없다
+        print('ℹ 비교할 파일이 없어 라이브 반영은 확인하지 않았습니다 (배포 성공 여부만 확인된 상태)')
+    elif ok:
         print('✅ 라이브 반영 확인')
     else:
         print('⚠️  라이브에 반영되지 않은 파일이 있습니다')
-    sys.exit(0 if ok else 1)
+    sys.exit(1 if ok is False else 0)
 
 
 if __name__ == '__main__':
