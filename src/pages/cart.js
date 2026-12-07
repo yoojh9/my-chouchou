@@ -1,9 +1,25 @@
 import { getCart, removeFromCart, updateCartItemQty, updateCartBadge, clearCart, getSource } from '../cart.js'
+import { escapeHtml, isBrandId } from '../escape.js'
+import { backOr } from '../overlay.js'
 
 const BACK_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>`
 
 const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSeZizFGM2RLkzbSWi9j0Utn-QgwbI2DowSWwC9FMoHO4nRGlg/viewform'
 const ENTRY_PRODUCTS = 'entry.212051867'
+
+// 품절 상품 ID. 장바구니에 들어올 때마다 새로 받아 오고, 받기 전에는 직전 값을 쓴다
+let soldoutIds = new Set()
+
+function isSoldout(item) {
+  return soldoutIds.has(String(item.id))
+}
+
+// 지금 화면에 그려진 품절 표시 상태 (담긴 순서대로 1/0). 품절 목록을 받은 뒤 다시 그릴지 판단하는 데 쓴다
+let renderedSoldoutKey = ''
+
+function soldoutKey(cart) {
+  return cart.map(item => (isSoldout(item) ? 1 : 0)).join('')
+}
 
 function itemPrice(item) {
   return item.basePrice + Math.round(item.addPrice * 1.6)
@@ -28,6 +44,7 @@ function buildFormUrl(items) {
 function renderContent(app) {
   const cart = getCart()
   const content = document.getElementById('cart-content')
+  renderedSoldoutKey = soldoutKey(cart)
 
   if (cart.length === 0) {
     content.innerHTML = `<div class="state-empty">장바구니가 비어 있어요</div>`
@@ -40,25 +57,33 @@ function renderContent(app) {
   const itemsHTML = cart.map(item => {
     const price = itemPrice(item)
     const qty = item.quantity || 1
-    const meta = [item.selectedColor, item.size].filter(Boolean).join(' / ')
-    const color = item.selectedColor || ''
+    // 장바구니 값은 브라우저 저장소에서 온다. 화면에 넣기 전에 전부 글자로만 보이게 바꾼다
+    const meta = escapeHtml([item.selectedColor, item.size].filter(Boolean).join(' / '))
+    const color = escapeHtml(item.selectedColor || '')
+    const id = escapeHtml(item.id)
+    const size = escapeHtml(item.size)
+    // 브랜드명일 수 없는 값이 저장돼 있으면 상세로 가는 링크를 걸지 않는다 (눌러도 홈으로 튕길 뿐이다)
+    const href = isBrandId(item.brand) && item.id ? `#/product/${encodeURIComponent(item.brand)}/${encodeURIComponent(item.id)}` : ''
+    const soldout = isSoldout(item)
+    // 상세 페이지와 같이 품절이면 SALE 대신 품절을 보여준다
+    const tag = soldout ? ' <span class="soldout-tag">품절</span>' : item.name.includes('(세일)') ? ' <span class="sale-tag">SALE</span>' : ''
     return `
-      <div class="cart-item">
-        ${item.thumbnail_url ? `<img class="cart-item__thumb" src="${item.thumbnail_url}" alt="${item.name}" onerror="this.style.display='none'">` : ''}
+      <div class="cart-item${soldout ? ' cart-item--soldout' : ''}"${href ? ` data-href="${escapeHtml(href)}"` : ''}>
+        ${item.thumbnail_url ? `<img class="cart-item__thumb" src="${escapeHtml(item.thumbnail_url)}" alt="${escapeHtml(item.name)}" onerror="this.style.display='none'">` : ''}
         <div class="cart-item__info">
-          <div class="cart-item__brand">${item.brand}</div>
-          <div class="cart-item__name">${item.name.replace('(세일) ', '')}${item.name.includes('(세일)') ? ' <span class="sale-tag">SALE</span>' : ''}</div>
+          <div class="cart-item__brand">${escapeHtml(item.brand)}</div>
+          <div class="cart-item__name">${escapeHtml(item.name.replace('(세일) ', ''))}${tag}</div>
           ${meta ? `<div class="cart-item__meta">${meta}</div>` : ''}
           <div class="cart-item__bottom">
             <div class="qty-stepper qty-stepper--sm">
-              <button class="qty-stepper__btn" data-id="${item.id}" data-size="${item.size}" data-color="${color}" data-delta="-1">−</button>
+              <button class="qty-stepper__btn" data-id="${id}" data-size="${size}" data-color="${color}" data-delta="-1">−</button>
               <span class="qty-stepper__num">${qty}</span>
-              <button class="qty-stepper__btn" data-id="${item.id}" data-size="${item.size}" data-color="${color}" data-delta="1">+</button>
+              <button class="qty-stepper__btn" data-id="${id}" data-size="${size}" data-color="${color}" data-delta="1">+</button>
             </div>
             <div class="cart-item__price">${formatPrice(price * qty)}</div>
           </div>
         </div>
-        <button class="cart-item__remove" data-id="${item.id}" data-size="${item.size}" data-color="${color}" aria-label="삭제">✕</button>
+        <button class="cart-item__remove" data-id="${id}" data-size="${size}" data-color="${color}" aria-label="삭제">✕</button>
       </div>`
   }).join('')
 
@@ -74,7 +99,23 @@ function renderContent(app) {
     </div>`
 }
 
-function handleClick(app) {
+// 장바구니를 먼저 그린 뒤 품절 목록을 받아 와서, 담긴 상품의 품절 여부가 달라졌으면 다시 그린다.
+// 품절 상품도 담기와 주문서 작성은 그대로 되고, 표시만 한다
+async function refreshSoldout(app) {
+  let ids
+  try {
+    const res = await fetch('data/soldout.json')
+    ids = new Set((res.ok ? await res.json() : []).map(String))
+  } catch {
+    return
+  }
+  soldoutIds = ids
+  // 받는 사이 장바구니를 나갔다 다시 들어왔을 수도 있으므로, 처음 그린 화면이 아니라
+  // 지금 떠 있는 장바구니를 기준으로 표시가 달라져야 할 때만 다시 그린다
+  if (document.getElementById('cart-content') && soldoutKey(getCart()) !== renderedSoldoutKey) renderContent(app)
+}
+
+function handleClick(app, onOpenProduct) {
   return e => {
     const removeBtn = e.target.closest('.cart-item__remove')
     if (removeBtn) {
@@ -97,6 +138,16 @@ function handleClick(app) {
       return
     }
 
+    // 상품의 썸네일·브랜드·이름·옵션 글자를 누르면 상세 페이지로 이동.
+    // 카드 여백과 수량·가격 줄은 수량 버튼·삭제 버튼을 누르려다 잘못 눌리기 쉬워 제외
+    const link = e.target.closest('.cart-item__thumb, .cart-item__brand, .cart-item__name, .cart-item__meta')
+    const cartItem = link && link.closest('.cart-item[data-href]')
+    if (cartItem) {
+      if (onOpenProduct) onOpenProduct(cartItem.dataset.href)
+      else location.hash = cartItem.dataset.href
+      return
+    }
+
     if (e.target.id === 'order-btn') {
       const currentCart = getCart()
       if (currentCart.length === 0) return
@@ -113,7 +164,7 @@ function handleClick(app) {
   }
 }
 
-export function renderCart(app) {
+export function renderCart(app, onOpenProduct) {
   app.innerHTML = `
     <div class="header">
       <button class="header__logo" aria-label="홈으로">마이슈슈</button>
@@ -128,13 +179,16 @@ export function renderCart(app) {
 
   document.getElementById('back-btn').addEventListener('click', () => {
     if (history.length > 1) {
-      history.back()
+      // 방문 기록이 있어도 이 칸이 맨 앞이면(장바구니 주소로 바로 들어온 탭 등) 뒤로 갈 곳이 없어 아무 일도 일어나지 않는다.
+      // 그때는 홈으로 보낸다
+      backOr('#/')
     } else {
       location.hash = '#/'
     }
   })
 
-  document.getElementById('cart-content').addEventListener('click', handleClick(app))
+  document.getElementById('cart-content').addEventListener('click', handleClick(app, onOpenProduct))
 
   renderContent(app)
+  refreshSoldout(app)
 }

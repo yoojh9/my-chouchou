@@ -16,7 +16,8 @@ const OrderStatus = (() => {
   // 1행에 이 헤더가 모두 있는 탭을 주문 탭으로 본다 (공백은 무시하고 비교)
   const HEADER = { order: '인덱스', phone: '연락처', items: '주문 내역' }
 
-  // 같은 인덱스로 15분 안에 10번 틀리면 잠근다 (뒷자리 4자리 무작위 대입 방지)
+  // 같은 인덱스로 10번 틀리면 잠근다 (뒷자리 4자리 무작위 대입 방지). 틀릴 때마다 15분을 다시 세므로,
+  // 마지막으로 틀린 뒤 15분 동안 시도가 없어야 횟수가 지워진다
   const MAX_FAILS = 10
   const LOCK_SECONDS = 15 * 60
 
@@ -32,24 +33,28 @@ const OrderStatus = (() => {
 
     const cache = CacheService.getScriptCache()
     const failKey = 'orderstatus_fail:' + order
-    const fails = Number(cache.get(failKey) || 0)
-    if (fails >= MAX_FAILS) return { ok: false, error: 'locked' }
+    // 시도 횟수는 찾아보기 전에 먼저 올린다 (맞으면 아래에서 지운다)
+    const attempt = countAttempt(cache, failKey)
+    if (attempt !== 'ok') return { ok: false, error: attempt }
 
     // 같은 인덱스가 여러 번 있으면 (탭이 여러 개인 경우 등) 마지막 것을 쓴다
     let found = null
-    orderSheets().forEach(({ sheet, col }) => {
-      const orders = column(sheet, col.order)
-      const phones = column(sheet, col.phone)
-      orders.forEach((v, i) => {
-        if (String(v).trim() === order && lastDigits(phones[i]) === phone) found = { sheet, col, row: i + 2 }
+    try {
+      orderSheets().forEach(({ sheet, col }) => {
+        const orders = column(sheet, col.order)
+        const phones = column(sheet, col.phone)
+        orders.forEach((v, i) => {
+          if (String(v).trim() === order && lastDigits(phones[i]) === phone) found = { sheet, col, row: i + 2 }
+        })
       })
-    })
+    } catch (err) {
+      // 시트를 읽다 실패한 것은 틀린 시도가 아니다. 그대로 세면 장애 중에 다시 눌러 본 고객이 잠긴다
+      uncountAttempt(cache, failKey)
+      throw err
+    }
 
     // 주문이 없을 때와 뒷자리가 틀릴 때를 구분하지 않는다 (주문 존재 여부 노출 방지)
-    if (!found) {
-      cache.put(failKey, String(fails + 1), LOCK_SECONDS)
-      return { ok: false, error: 'not_found' }
-    }
+    if (!found) return { ok: false, error: 'not_found' }
     cache.remove(failKey)
 
     const raw = String(found.sheet.getRange(found.row, found.col.items).getValue())
@@ -58,6 +63,35 @@ const OrderStatus = (() => {
       // 장바구니 주문서가 끝에 붙이는 유입경로 줄(from notion1)은 뺀다
       .filter(s => s && !/^from\s/i.test(s))
     return { ok: true, order, lines }
+  }
+
+  // 틀린 횟수를 "읽고 → 하나 올려 적는" 사이에 다른 요청이 끼어들면, 동시에 보낸 여러 번의 시도가 한 번으로만 세어진다
+  // (한꺼번에 많이 보내면 10번 제한을 넘겨 찍어 볼 수 있다). 읽고 적는 동안은 한 요청만 들어오게 잠근다.
+  // 돌려주는 값: 'ok'(시도해도 됨) / 'locked'(횟수 초과) / 'busy'(잠금을 얻지 못함 → 잠시 후 다시)
+  function countAttempt(cache, failKey) {
+    const lock = LockService.getScriptLock()
+    if (!lock.tryLock(5000)) return 'busy'
+    try {
+      const fails = Number(cache.get(failKey) || 0)
+      if (fails >= MAX_FAILS) return 'locked'
+      cache.put(failKey, String(fails + 1), LOCK_SECONDS)
+      return 'ok'
+    } finally {
+      lock.releaseLock()
+    }
+  }
+
+  // 방금 올린 횟수 하나를 되돌린다 (찾아보다가 오류가 난 경우)
+  function uncountAttempt(cache, failKey) {
+    const lock = LockService.getScriptLock()
+    if (!lock.tryLock(5000)) return
+    try {
+      const fails = Number(cache.get(failKey) || 0)
+      if (fails <= 1) cache.remove(failKey)
+      else cache.put(failKey, String(fails - 1), LOCK_SECONDS)
+    } finally {
+      lock.releaseLock()
+    }
   }
 
   // 010-1234-5678 / 01012345678 / 숫자로 바뀐 1012345678 모두 뒷자리 4개로 비교

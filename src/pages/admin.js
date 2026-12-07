@@ -1,3 +1,6 @@
+import { escapeHtml } from '../escape.js'
+import { loadSoldoutIds } from '../soldout.js'
+
 const BACK_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>`
 
 const CONCURRENCY = 24
@@ -88,23 +91,30 @@ export async function renderAdmin(app) {
   const page = app.querySelector('.admin')
   const loading = document.getElementById('admin-loading')
 
-  let allProducts, soldoutArr
+  let allProducts, soldout
   try {
-    const [products, soldoutRes] = await Promise.all([
+    const [products, loaded] = await Promise.all([
       loadAllProducts((d, t) => {
         loading.textContent = `상품 목록 불러오는 중… (${Math.round((d / t) * 100)}%)`
       }),
-      fetch('data/soldout.json'),
+      loadSoldoutIds({ fresh: true }),
     ])
     allProducts = products
-    soldoutArr = soldoutRes.ok ? await soldoutRes.json() : []
+    soldout = loaded
   } catch (e) {
     loading.textContent = '데이터를 불러오지 못했습니다.'
     return
   }
+  // 품절 목록을 읽지 못한 채 빈 목록으로 시작하면, 여기서 내보낸 soldout.json 이 기존 품절 표시를 전부 지운다
+  if (!soldout.ok) {
+    if (loading.isConnected) loading.textContent = 'soldout.json 을 읽지 못했습니다. 파일 내용(쉼표·괄호가 맞는지)을 확인한 뒤 다시 열어 주세요.'
+    return
+  }
+  // 받는 사이 다른 화면으로 나갔으면 그만둔다 (지금 화면에 없는 요소에 손대다 오류가 난다)
+  if (!page.isConnected) return
 
   const sets = {
-    soldout: new Set(soldoutArr.map(String)),
+    soldout: new Set(soldout.ids),
     sale: new Set(),
   }
   let mode = 'soldout'
@@ -160,11 +170,11 @@ export async function renderAdmin(app) {
     return `
       <div class="admin-row${on ? ' is-on' : ''}" data-idx="${p.idx}">
         <div class="admin-row__thumb-wrap">
-          ${p.thumb ? `<img class="admin-row__thumb" src="${p.thumb}" alt="" loading="lazy" onerror="this.style.opacity=0">` : ''}
+          ${p.thumb ? `<img class="admin-row__thumb" src="${escapeHtml(p.thumb)}" alt="" loading="lazy" onerror="this.style.opacity=0">` : ''}
         </div>
         <div class="admin-row__info">
-          <div class="admin-row__name">${p.name}</div>
-          <div class="admin-row__meta">${p.brand} · ${p.id}</div>
+          <div class="admin-row__name">${escapeHtml(p.name)}</div>
+          <div class="admin-row__meta">${escapeHtml(p.brand)} · ${escapeHtml(p.id)}</div>
         </div>
         <button class="admin-row__toggle${shownOn ? ' is-on' : ''}" data-idx="${p.idx}" role="switch" aria-checked="${shownOn}"${locked ? ' disabled' : ''}>
           <span class="admin-row__toggle-label">${locked ? '세일' : on ? m.onLabel : m.offLabel}</span>

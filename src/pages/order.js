@@ -20,6 +20,7 @@ const ERROR_TEXT = {
   invalid: '주문번호와 전화번호 뒷자리 4자리를 확인해 주세요.',
   not_found: '주문 정보를 찾을 수 없어요. 주문번호와 전화번호 뒷자리를 확인해 주세요.',
   locked: '조회 시도가 너무 많아요. 15분 뒤에 다시 시도해 주세요.',
+  busy: '지금 조회가 몰려 있어요. 잠시 후 다시 시도해 주세요.',
 }
 
 function esc(s) {
@@ -56,7 +57,10 @@ async function fetchOrder(order, phone) {
 function parseLine(line) {
   const [info, ...rest] = line.split(/\s*(?:->|→)\s*/)
   const history = rest.map(x => x.trim()).filter(Boolean)
-  const parts = info.split('/').map(x => x.trim()).filter(Boolean)
+  // 칸 구분은 공백이 붙은 "/" 다 (주문서가 " / "로 만든다). 상품명 안의 "/"(예: 스커트[버건디/네이비])는 나누지 않는다.
+  // 공백 없이 "상품/색상/사이즈"로 적은 줄은 구분할 방법이 없어 예전처럼 "/"마다 나눈다
+  const spaced = /\s+\/\s*|\s*\/\s+/
+  const parts = info.split(spaced.test(info) ? spaced : '/').map(x => x.trim()).filter(Boolean)
   const price = parts.length > 1 && /원$/.test(parts[parts.length - 1]) ? parts.pop() : ''
   const qty = parts.length > 1 && /^\d+\s*개$/.test(parts[parts.length - 1]) ? parts.pop() : ''
   const name = parts.shift() || info.trim()
@@ -209,7 +213,8 @@ export function renderOrder(app, initialOrder = '') {
       return
     }
     if (!data.ok) {
-      savePhone(order, '')
+      // 조회가 몰려 처리하지 못한 것(busy)은 뒷자리가 틀린 것이 아니므로 기억해 둔 뒷자리를 지우지 않는다
+      if (data.error !== 'busy') savePhone(order, '')
       showForm(order, ERROR_TEXT[data.error] || ERROR_TEXT.not_found)
       return
     }

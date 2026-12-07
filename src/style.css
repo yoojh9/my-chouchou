@@ -1320,6 +1320,13 @@ html, body {
   min-width: 0;
 }
 
+.cart-item[data-href] .cart-item__thumb,
+.cart-item[data-href] .cart-item__brand,
+.cart-item[data-href] .cart-item__name,
+.cart-item[data-href] .cart-item__meta {
+  cursor: pointer;
+}
+
 .cart-item__brand {
   font-size: 10px;
   font-weight: 600;
@@ -1347,6 +1354,22 @@ html, body {
   background: #e05a5a;
   letter-spacing: 0.4px;
   vertical-align: middle;
+}
+
+.soldout-tag {
+  display: inline-block;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--white);
+  background: var(--ink);
+  letter-spacing: 0.4px;
+  vertical-align: middle;
+}
+
+.cart-item--soldout .cart-item__thumb {
+  opacity: 0.4;
 }
 
 .cart-item__meta {
