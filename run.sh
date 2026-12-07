@@ -7,15 +7,15 @@ cd "$(dirname "$0")"
 echo
 echo "====================="
 echo
-python3 convert_excel.py data/page_crawl_2026-12-03.xlsx --clean-thumbnails --duplicate refresh
+python3 convert_excel.py data/page_crawl_2026-12-06.xlsx --clean-thumbnails --duplicate refresh
 echo
 echo "====================="
 echo
-# python3 convert_excel.py data/2026-11-27.xlsx --duplicate always
+python3 convert_excel.py data/2026-12-06.xlsx --duplicate always
 echo
 echo "====================="
 echo
-python3 convert_excel.py --purge 2026-10-03
+python3 convert_excel.py --purge 2026-10-06
 echo
 echo "====================="
 echo

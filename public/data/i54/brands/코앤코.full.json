@@ -860,5 +860,59 @@
       }
     ],
     "mfg_date": "2026-10-08"
+  },
+  {
+    "id": "26120621644",
+    "brand": "코앤코",
+    "name": "코앤코.동그리냐옹모자",
+    "price_sale": 16000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-131.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1207/mo1207-131.jpg"
+    ],
+    "colors": [
+      {
+        "name": "크림",
+        "add_price": 0
+      },
+      {
+        "name": "브라운",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26120621645",
+    "brand": "코앤코",
+    "name": "코앤코.포근머플러",
+    "price_sale": 16000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-132.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1207/mo1207-132.jpg"
+    ],
+    "colors": [
+      {
+        "name": "꽃",
+        "add_price": 0
+      },
+      {
+        "name": "하트",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
   }
 ]

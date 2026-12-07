@@ -989,5 +989,48 @@
       }
     ],
     "mfg_date": "2026-11-10"
+  },
+  {
+    "id": "26120621631",
+    "brand": "아이언더스탠드",
+    "name": "아이언더스탠드.포근플리스반집업",
+    "price_sale": 46400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-118.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1207/mo1207-118.jpg"
+    ],
+    "colors": [
+      {
+        "name": "체크",
+        "add_price": 0
+      },
+      {
+        "name": "플라워",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      },
+      {
+        "name": "XL",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
   }
 ]

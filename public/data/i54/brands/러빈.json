@@ -2142,5 +2142,45 @@
       }
     ],
     "mfg_date": "2026-11-02"
+  },
+  {
+    "id": "26120621451",
+    "brand": "러빈",
+    "name": "러빈.모카카우자켓",
+    "price_sale": 59200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1204/mo1204-009.jpg",
+    "colors": [
+      {
+        "name": "원컬러",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "1",
+        "add_price": 0
+      },
+      {
+        "name": "3",
+        "add_price": 0
+      },
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-04"
   }
 ]

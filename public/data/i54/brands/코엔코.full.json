@@ -3272,5 +3272,114 @@
       }
     ],
     "mfg_date": "2026-11-27"
+  },
+  {
+    "id": "26120610001",
+    "brand": "코엔코",
+    "name": "코엔코.피치골지티",
+    "price_sale": 16000,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/4C1796556338/1_4_7951796556338.jpg",
+    "detail_images": [
+      "https://img2.kidsvillage.co.kr/4C1796556338/1_4_7951796556338.jpg",
+      "https://img2.kidsvillage.co.kr/4C1796556338/2_4_4141796556338.jpg",
+      "https://img2.kidsvillage.co.kr/4C1796556338/3_4_7721796556338.jpg",
+      "https://img2.kidsvillage.co.kr/4C1796556338/4_4_6461796556338.jpg",
+      "https://img2.kidsvillage.co.kr/4C1796556338/5_4_9421796556339.jpg",
+      "https://img2.kidsvillage.co.kr/4C1796556338/6_4_9081796556339.jpg"
+    ],
+    "colors": [
+      {
+        "name": "오트밀",
+        "add_price": 0
+      },
+      {
+        "name": "민트",
+        "add_price": 0
+      },
+      {
+        "name": "멜란지",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XXS",
+        "add_price": 0
+      },
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-06"
+  },
+  {
+    "id": "26120610003",
+    "brand": "코엔코",
+    "name": "코엔코.포근머플러",
+    "price_sale": 16000,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/3C1796556338/1_3_8361796556338.jpg",
+    "detail_images": [
+      "https://img2.kidsvillage.co.kr/3C1796556338/1_3_8361796556338.jpg",
+      "https://img2.kidsvillage.co.kr/3C1796556338/2_3_5661796556338.jpg",
+      "https://img2.kidsvillage.co.kr/3C1796556338/3_3_1191796556338.jpg"
+    ],
+    "colors": [
+      {
+        "name": "꽃",
+        "add_price": 0
+      },
+      {
+        "name": "하트",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-06"
+  },
+  {
+    "id": "26120610005",
+    "brand": "코엔코",
+    "name": "코엔코.동그리냐옹모자",
+    "price_sale": 16000,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/2C1796556338/1_2_5541796556338.jpg",
+    "detail_images": [
+      "https://img2.kidsvillage.co.kr/2C1796556338/1_2_5541796556338.jpg",
+      "https://img2.kidsvillage.co.kr/2C1796556338/2_2_7181796556338.jpg"
+    ],
+    "colors": [
+      {
+        "name": "크림",
+        "add_price": 0
+      },
+      {
+        "name": "브라운",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-06"
   }
 ]

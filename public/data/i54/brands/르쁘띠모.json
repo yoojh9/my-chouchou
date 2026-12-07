@@ -1265,7 +1265,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-11-26"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26112521618",
@@ -1342,5 +1342,81 @@
       }
     ],
     "mfg_date": "2026-11-26"
+  },
+  {
+    "id": "26120621607",
+    "brand": "르쁘띠모",
+    "name": "르쁘띠모.메리블리원피스",
+    "price_sale": 54400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-094.jpg",
+    "colors": [
+      {
+        "name": "검정",
+        "add_price": 0
+      },
+      {
+        "name": "레드",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      },
+      {
+        "name": "XL",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26120621609",
+    "brand": "르쁘띠모",
+    "name": "르쁘띠모.하트포켓조거",
+    "price_sale": 22400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-096.jpg",
+    "colors": [
+      {
+        "name": "핑크",
+        "add_price": 0
+      },
+      {
+        "name": "블루",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      },
+      {
+        "name": "XL",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
   }
 ]

@@ -2926,5 +2926,85 @@
       }
     ],
     "mfg_date": "2026-11-26"
+  },
+  {
+    "id": "26120621452",
+    "brand": "멜멜",
+    "name": "멜멜.ST기모머플러",
+    "price_sale": 12800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1204/mo1204-010.jpg",
+    "colors": [
+      {
+        "name": "올리브",
+        "add_price": 0
+      },
+      {
+        "name": "라벤더",
+        "add_price": 0
+      },
+      {
+        "name": "브라운",
+        "add_price": 0
+      },
+      {
+        "name": "레드",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-04"
+  },
+  {
+    "id": "26120621646",
+    "brand": "멜멜",
+    "name": "멜멜.기모골덴9부팬츠",
+    "price_sale": 25600,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-133.jpg",
+    "colors": [
+      {
+        "name": "밀크크림",
+        "add_price": 0
+      },
+      {
+        "name": "더스티퍼플",
+        "add_price": 0
+      },
+      {
+        "name": "차콜",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "2XS",
+        "add_price": 0
+      },
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      },
+      {
+        "name": "XL",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
   }
 ]

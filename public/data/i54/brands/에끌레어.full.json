@@ -899,5 +899,44 @@
       }
     ],
     "mfg_date": "2026-11-18"
+  },
+  {
+    "id": "26120621538",
+    "brand": "에끌레어",
+    "name": "에끌레어.캐리원피스",
+    "price_sale": 59200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-025.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1207/mo1207-025.jpg"
+    ],
+    "colors": [
+      {
+        "name": "원컬러",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      },
+      {
+        "name": "XL",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
   }
 ]

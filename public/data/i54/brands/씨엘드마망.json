@@ -25,7 +25,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-11-16"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26111521429",
@@ -129,7 +129,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-11-16"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26111521432",
@@ -185,7 +185,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-11-16"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26111521434",
@@ -353,7 +353,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-11-16"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26111521439",
@@ -381,7 +381,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-11-16"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26111521440",
@@ -669,7 +669,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-11-27"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26112721502",
@@ -693,7 +693,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-11-27"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26112721503",
@@ -737,7 +737,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-11-27"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26112721504",
@@ -774,5 +774,97 @@
       }
     ],
     "mfg_date": "2026-11-27"
+  },
+  {
+    "id": "26120621623",
+    "brand": "씨엘드마망",
+    "name": "씨엘드마망.메리뷔스티에블루머세트",
+    "price_sale": 51200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-110.jpg",
+    "colors": [
+      {
+        "name": "라이트블루",
+        "add_price": 0
+      },
+      {
+        "name": "레드",
+        "add_price": 0
+      },
+      {
+        "name": "네이비",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "BS",
+        "add_price": 0
+      },
+      {
+        "name": "BM",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26120621629",
+    "brand": "씨엘드마망",
+    "name": "씨엘드마망.프릴슈트별단추레깅스세트",
+    "price_sale": 43200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-116.jpg",
+    "colors": [
+      {
+        "name": "아이보리",
+        "add_price": 0
+      },
+      {
+        "name": "라임",
+        "add_price": 0
+      },
+      {
+        "name": "그레이",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "BS",
+        "add_price": 0
+      },
+      {
+        "name": "BM",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26120621630",
+    "brand": "씨엘드마망",
+    "name": "씨엘드마망.홀리데이자바라슈트",
+    "price_sale": 46400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-117.jpg",
+    "colors": [
+      {
+        "name": "레드",
+        "add_price": 0
+      },
+      {
+        "name": "네이비",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "BS",
+        "add_price": 0
+      },
+      {
+        "name": "BM",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
   }
 ]

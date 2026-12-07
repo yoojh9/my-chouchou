@@ -773,7 +773,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-10-08"
+    "mfg_date": "2026-12-07"
   },
   {
     "id": "26100721592",
@@ -1890,5 +1890,133 @@
       }
     ],
     "mfg_date": "2026-11-26"
+  },
+  {
+    "id": "26120621532",
+    "brand": "씨티모자",
+    "name": "씨티모자.공룡니트귀달이",
+    "price_sale": 12800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-019.jpg",
+    "colors": [
+      {
+        "name": "베이지",
+        "add_price": 0
+      },
+      {
+        "name": "카키",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26120621533",
+    "brand": "씨티모자",
+    "name": "씨티모자.러블리하트패딩귀달이",
+    "price_sale": 20800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-020.jpg",
+    "colors": [
+      {
+        "name": "화이트",
+        "add_price": 0
+      },
+      {
+        "name": "핑크",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26120621534",
+    "brand": "씨티모자",
+    "name": "씨티모자.바둑이안감귀달이",
+    "price_sale": 20800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-021.jpg",
+    "colors": [
+      {
+        "name": "원컬러",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26120621536",
+    "brand": "씨티모자",
+    "name": "씨티모자.패딩곰망토",
+    "price_sale": 20800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-023.jpg",
+    "colors": [
+      {
+        "name": "연핑크",
+        "add_price": 0
+      },
+      {
+        "name": "레드",
+        "add_price": 0
+      },
+      {
+        "name": "겨자",
+        "add_price": 0
+      },
+      {
+        "name": "차콜",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26120621537",
+    "brand": "씨티모자",
+    "name": "씨티모자.패딩안감귀달이햇",
+    "price_sale": 20800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1207/mo1207-024.jpg",
+    "colors": [
+      {
+        "name": "블랙",
+        "add_price": 0
+      },
+      {
+        "name": "진베이지",
+        "add_price": 0
+      },
+      {
+        "name": "연베이지",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-07"
   }
 ]
