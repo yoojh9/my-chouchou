@@ -517,5 +517,60 @@
       }
     ],
     "mfg_date": "2026-11-26"
+  },
+  {
+    "id": "26120921602",
+    "brand": "본비니",
+    "name": "본비니.뽀송뽀송하프넥티",
+    "price_sale": 11200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1210/mo1210-042.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1210/mo1210-042.jpg"
+    ],
+    "colors": [
+      {
+        "name": "크림",
+        "add_price": 0
+      },
+      {
+        "name": "베이비핑크",
+        "add_price": 0
+      },
+      {
+        "name": "블랙",
+        "add_price": 0
+      },
+      {
+        "name": "브라운",
+        "add_price": 0
+      },
+      {
+        "name": "올리브",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      },
+      {
+        "name": "XL",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-10"
   }
 ]

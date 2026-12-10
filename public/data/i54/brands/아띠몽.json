@@ -862,5 +862,45 @@
       }
     ],
     "mfg_date": "2026-11-26"
+  },
+  {
+    "id": "26120921559",
+    "brand": "아띠몽",
+    "name": "아띠몽.패딩누비상하",
+    "price_sale": 41600,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-037.jpg",
+    "colors": [
+      {
+        "name": "곤색",
+        "add_price": 0
+      },
+      {
+        "name": "베이지",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "3",
+        "add_price": 0
+      },
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-09"
   }
 ]

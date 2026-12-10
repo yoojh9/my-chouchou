@@ -1031,7 +1031,7 @@
         "add_price": 2000
       }
     ],
-    "mfg_date": "2026-10-26"
+    "mfg_date": "2026-12-09"
   },
   {
     "id": "26102521598",
@@ -1483,7 +1483,7 @@
         "add_price": 2000
       }
     ],
-    "mfg_date": "2026-10-26"
+    "mfg_date": "2026-12-09"
   },
   {
     "id": "26102521606",
@@ -1530,7 +1530,7 @@
         "add_price": 2000
       }
     ],
-    "mfg_date": "2026-10-26"
+    "mfg_date": "2026-12-09"
   },
   {
     "id": "26102521607",
@@ -2437,7 +2437,7 @@
         "add_price": 2000
       }
     ],
-    "mfg_date": "2026-11-23"
+    "mfg_date": "2026-12-09"
   },
   {
     "id": "26112221399",
@@ -2485,5 +2485,259 @@
       }
     ],
     "mfg_date": "2026-11-23"
+  },
+  {
+    "id": "26120921549",
+    "brand": "백프로코튼",
+    "name": "백프로코튼.나홀로맨투맨",
+    "price_sale": 16000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-027.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1209/mo1209-027.jpg"
+    ],
+    "colors": [
+      {
+        "name": "오트밀",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      },
+      {
+        "name": "13",
+        "add_price": 2000
+      },
+      {
+        "name": "15",
+        "add_price": 2000
+      }
+    ],
+    "mfg_date": "2026-12-09"
+  },
+  {
+    "id": "26120921550",
+    "brand": "백프로코튼",
+    "name": "백프로코튼.댄싱산타맨투맨",
+    "price_sale": 16000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-028.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1209/mo1209-028.jpg"
+    ],
+    "colors": [
+      {
+        "name": "오트밀",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      },
+      {
+        "name": "13",
+        "add_price": 2000
+      },
+      {
+        "name": "15",
+        "add_price": 2000
+      }
+    ],
+    "mfg_date": "2026-12-09"
+  },
+  {
+    "id": "26120921551",
+    "brand": "백프로코튼",
+    "name": "백프로코튼.디어산타맨투맨",
+    "price_sale": 16000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-029.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1209/mo1209-029.jpg"
+    ],
+    "colors": [
+      {
+        "name": "오트밀",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      },
+      {
+        "name": "13",
+        "add_price": 2000
+      },
+      {
+        "name": "15",
+        "add_price": 2000
+      }
+    ],
+    "mfg_date": "2026-12-09"
+  },
+  {
+    "id": "26120921552",
+    "brand": "백프로코튼",
+    "name": "백프로코튼.산타팬츠",
+    "price_sale": 12800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-030.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1209/mo1209-030.jpg"
+    ],
+    "colors": [
+      {
+        "name": "화이트",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-09"
+  },
+  {
+    "id": "26120921555",
+    "brand": "백프로코튼",
+    "name": "백프로코튼.크리스마스맨투맨",
+    "price_sale": 12800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-033.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1209/mo1209-033.jpg"
+    ],
+    "colors": [
+      {
+        "name": "레드",
+        "add_price": 0
+      },
+      {
+        "name": "그린",
+        "add_price": 0
+      },
+      {
+        "name": "아이보리",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-09"
+  },
+  {
+    "id": "26120921556",
+    "brand": "백프로코튼",
+    "name": "백프로코튼.크리스마스양기모단가라맨투맨",
+    "price_sale": 19200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-034.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1209/mo1209-034.jpg"
+    ],
+    "colors": [
+      {
+        "name": "레드",
+        "add_price": 0
+      },
+      {
+        "name": "그린",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      },
+      {
+        "name": "13",
+        "add_price": 2000
+      },
+      {
+        "name": "15",
+        "add_price": 2000
+      }
+    ],
+    "mfg_date": "2026-12-09"
   }
 ]

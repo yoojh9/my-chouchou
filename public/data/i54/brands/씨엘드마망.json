@@ -866,5 +866,137 @@
       }
     ],
     "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26120921525",
+    "brand": "씨엘드마망",
+    "name": "씨엘드마망.레드뭉치슈트",
+    "price_sale": 40000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-003.jpg",
+    "colors": [
+      {
+        "name": "레드",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-09"
+  },
+  {
+    "id": "26120921526",
+    "brand": "씨엘드마망",
+    "name": "씨엘드마망.메리니삭스",
+    "price_sale": 19200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-004.jpg",
+    "colors": [
+      {
+        "name": "그린+레드",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-09"
+  },
+  {
+    "id": "26120921527",
+    "brand": "씨엘드마망",
+    "name": "씨엘드마망.메리도트바라클라바",
+    "price_sale": 16000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-005.jpg",
+    "colors": [
+      {
+        "name": "요정",
+        "add_price": 0
+      },
+      {
+        "name": "곰돌이",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-09"
+  },
+  {
+    "id": "26120921528",
+    "brand": "씨엘드마망",
+    "name": "씨엘드마망.블랙뭉치슈트+산타양말",
+    "price_sale": 52800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-006.jpg",
+    "colors": [
+      {
+        "name": "원컬러",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-09"
+  },
+  {
+    "id": "26120921529",
+    "brand": "씨엘드마망",
+    "name": "씨엘드마망.산타줄뭉치슈트",
+    "price_sale": 40000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1209/mo1209-007.jpg",
+    "colors": [
+      {
+        "name": "레드ST",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-09"
   }
 ]
