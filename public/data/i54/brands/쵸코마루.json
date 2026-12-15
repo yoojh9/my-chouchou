@@ -1,113 +1,5 @@
 [
   {
-    "id": "26101221526",
-    "brand": "쵸코마루",
-    "name": "쵸코마루.꽃밭에서똑딱핀3판세트",
-    "price_sale": 12000,
-    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202610/mo1013/mo1013-114.jpg",
-    "colors": [
-      {
-        "name": "아이보리",
-        "add_price": 0
-      },
-      {
-        "name": "브라운",
-        "add_price": 0
-      }
-    ],
-    "sizes": [
-      {
-        "name": "FREE",
-        "add_price": 0
-      }
-    ],
-    "mfg_date": "2026-10-13"
-  },
-  {
-    "id": "26101221527",
-    "brand": "쵸코마루",
-    "name": "쵸코마루.니트플라워집게핀2판세트",
-    "price_sale": 16000,
-    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202610/mo1013/mo1013-115.jpg",
-    "colors": [
-      {
-        "name": "2판",
-        "add_price": 0
-      }
-    ],
-    "sizes": [
-      {
-        "name": "FREE",
-        "add_price": 0
-      }
-    ],
-    "mfg_date": "2026-10-13"
-  },
-  {
-    "id": "26101221528",
-    "brand": "쵸코마루",
-    "name": "쵸코마루.체리집게핀3판세트",
-    "price_sale": 16800,
-    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202610/mo1013/mo1013-116.jpg",
-    "colors": [
-      {
-        "name": "3판",
-        "add_price": 0
-      }
-    ],
-    "sizes": [
-      {
-        "name": "FREE",
-        "add_price": 0
-      }
-    ],
-    "mfg_date": "2026-10-13"
-  },
-  {
-    "id": "26101221529",
-    "brand": "쵸코마루",
-    "name": "쵸코마루.하트시그널똑딱핀3판세트",
-    "price_sale": 12000,
-    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202610/mo1013/mo1013-117.jpg",
-    "colors": [
-      {
-        "name": "아이보리",
-        "add_price": 0
-      },
-      {
-        "name": "베이지",
-        "add_price": 0
-      }
-    ],
-    "sizes": [
-      {
-        "name": "FREE",
-        "add_price": 0
-      }
-    ],
-    "mfg_date": "2026-10-13"
-  },
-  {
-    "id": "26101221530",
-    "brand": "쵸코마루",
-    "name": "쵸코마루.할로윈카니발2개세트",
-    "price_sale": 8000,
-    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202610/mo1013/mo1013-118.jpg",
-    "colors": [
-      {
-        "name": "2개",
-        "add_price": 0
-      }
-    ],
-    "sizes": [
-      {
-        "name": "FREE",
-        "add_price": 0
-      }
-    ],
-    "mfg_date": "2026-10-13"
-  },
-  {
     "id": "26102021573",
     "brand": "쵸코마루",
     "name": "쵸코마루.미니도트삼색똑딱핀3판세트",
@@ -454,5 +346,185 @@
       }
     ],
     "mfg_date": "2026-11-23"
+  },
+  {
+    "id": "26121410034",
+    "brand": "쵸코마루",
+    "name": "쵸코마루.플라워방울20개세트",
+    "price_sale": 22400,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/9C1797258356/1_9_4771797258356.jpg",
+    "colors": [
+      {
+        "name": "20개",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(꽃지름4cm)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121410037",
+    "brand": "쵸코마루",
+    "name": "쵸코마루.파스텔릴리헤어밴드3개세트",
+    "price_sale": 8000,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/8C1797258355/1_8_1641797258355.jpg",
+    "colors": [
+      {
+        "name": "3개",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(리본가로10cm)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121410040",
+    "brand": "쵸코마루",
+    "name": "쵸코마루.윈터플라워집게핀10개세트",
+    "price_sale": 12800,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/7C1797258354/1_7_281797258354.jpg",
+    "colors": [
+      {
+        "name": "10개",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(핀대5cm)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121410044",
+    "brand": "쵸코마루",
+    "name": "쵸코마루.쁘띠배색핀3판세트",
+    "price_sale": 7200,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/6C1797258353/1_6_6331797258353.jpg",
+    "colors": [
+      {
+        "name": "3판",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(가로4cm)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121410048",
+    "brand": "쵸코마루",
+    "name": "쵸코마루.쁘띠리본핀5컬러3판세트",
+    "price_sale": 9600,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/5C1797258352/1_5_5421797258352.jpg",
+    "colors": [
+      {
+        "name": "3판",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(가로4cm)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121410052",
+    "brand": "쵸코마루",
+    "name": "쵸코마루.미엘집게핀5컬러세트",
+    "price_sale": 16000,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/4C1797258351/1_4_6851797258351.jpg",
+    "colors": [
+      {
+        "name": "5세트",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(하트7cm)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121410056",
+    "brand": "쵸코마루",
+    "name": "쵸코마루.레드하트믹스핀3판세트",
+    "price_sale": 9600,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/3C1797258350/1_3_401797258350.jpg",
+    "colors": [
+      {
+        "name": "3판",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(하트5cm)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121410060",
+    "brand": "쵸코마루",
+    "name": "쵸코마루.골드샤이니헤어피스3개세트",
+    "price_sale": 9600,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/2C1797258350/1_2_1001797258350.jpg",
+    "colors": [
+      {
+        "name": "3개",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(리본8cm)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121410069",
+    "brand": "쵸코마루",
+    "name": "쵸코마루.하트코듀로이집게핀6개3판세트",
+    "price_sale": 17280,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/10C1797258357/1_10_9041797258357.jpg",
+    "colors": [
+      {
+        "name": "3판",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE(핀대3cm)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
   }
 ]

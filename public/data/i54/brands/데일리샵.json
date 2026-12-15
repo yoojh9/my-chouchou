@@ -1638,5 +1638,73 @@
       }
     ],
     "mfg_date": "2026-11-27"
+  },
+  {
+    "id": "26121421385",
+    "brand": "데일리샵",
+    "name": "데일리샵.루시집게핀세트 5set",
+    "price_sale": 6400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1214/mo1214-018.jpg",
+    "colors": [
+      {
+        "name": "1번",
+        "add_price": 0
+      },
+      {
+        "name": "2번",
+        "add_price": 0
+      },
+      {
+        "name": "3번",
+        "add_price": 0
+      },
+      {
+        "name": "4번",
+        "add_price": 0
+      },
+      {
+        "name": "5번",
+        "add_price": 0
+      },
+      {
+        "name": "6번",
+        "add_price": 0
+      },
+      {
+        "name": "7번",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121421386",
+    "brand": "데일리샵",
+    "name": "데일리샵.벨라핑크 집게핀세트 5set",
+    "price_sale": 6400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1214/mo1214-019.jpg",
+    "colors": [
+      {
+        "name": "리본",
+        "add_price": 0
+      },
+      {
+        "name": "고양이",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
   }
 ]

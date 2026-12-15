@@ -2734,5 +2734,29 @@
       }
     ],
     "mfg_date": "2026-12-08"
+  },
+  {
+    "id": "26121421466",
+    "brand": "코엔코",
+    "name": "코엔코.동그리머플러",
+    "price_sale": 16000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1214/mo1214-099.jpg",
+    "colors": [
+      {
+        "name": "브라운",
+        "add_price": 0
+      },
+      {
+        "name": "크림",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-14"
   }
 ]
