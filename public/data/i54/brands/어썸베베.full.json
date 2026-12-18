@@ -1897,7 +1897,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410039",
@@ -2030,7 +2030,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410050",
@@ -2080,7 +2080,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410054",
@@ -2210,7 +2210,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410064",
@@ -2267,7 +2267,7 @@
         "add_price": 2000
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410065",
@@ -2315,7 +2315,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410066",
@@ -2363,7 +2363,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410067",
@@ -2415,7 +2415,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410068",
@@ -2464,7 +2464,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410071",
@@ -2516,6 +2516,130 @@
         "add_price": 2000
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
+  },
+  {
+    "id": "26121621586",
+    "brand": "어썸베베",
+    "name": "어썸베베.누빔털배자조끼(남아)",
+    "price_sale": 41600,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-030.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-030.jpg"
+    ],
+    "colors": [
+      {
+        "name": "남아",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
+  },
+  {
+    "id": "26121621587",
+    "brand": "어썸베베",
+    "name": "어썸베베.누빔털배자조끼(여아)",
+    "price_sale": 38400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-031.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-031.jpg"
+    ],
+    "colors": [
+      {
+        "name": "여아",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
+  },
+  {
+    "id": "26121621590",
+    "brand": "어썸베베",
+    "name": "어썸베베.색동남아한복",
+    "price_sale": 60800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-034.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-034.jpg"
+    ],
+    "colors": [
+      {
+        "name": "색동",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
+  },
+  {
+    "id": "26121621591",
+    "brand": "어썸베베",
+    "name": "어썸베베.색동여아한복",
+    "price_sale": 60800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-035.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-035.jpg"
+    ],
+    "colors": [
+      {
+        "name": "색동",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
   }
 ]

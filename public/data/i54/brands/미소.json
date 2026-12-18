@@ -6242,5 +6242,97 @@
       }
     ],
     "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26121621648",
+    "brand": "미소",
+    "name": "미소.강아지인형양말",
+    "price_sale": 3200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1217/mo1217-028.jpg",
+    "colors": [
+      {
+        "name": "크림",
+        "add_price": 0
+      },
+      {
+        "name": "베이지",
+        "add_price": 0
+      },
+      {
+        "name": "핑크",
+        "add_price": 0
+      },
+      {
+        "name": "코코아",
+        "add_price": 0
+      },
+      {
+        "name": "진밤",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-17"
+  },
+  {
+    "id": "26121621649",
+    "brand": "미소",
+    "name": "미소.레드크리스마스양말",
+    "price_sale": 4000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1217/mo1217-029.jpg",
+    "colors": [
+      {
+        "name": "스노우곰",
+        "add_price": 0
+      },
+      {
+        "name": "배색도트",
+        "add_price": 0
+      },
+      {
+        "name": "흰눈꽃",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-17"
+  },
+  {
+    "id": "26121621650",
+    "brand": "미소",
+    "name": "미소.폼폼크리스마스머리띠",
+    "price_sale": 4800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1217/mo1217-030.jpg",
+    "colors": [
+      {
+        "name": "화이트",
+        "add_price": 0
+      },
+      {
+        "name": "레드",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "FREE",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-17"
   }
 ]

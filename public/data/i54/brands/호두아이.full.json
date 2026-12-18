@@ -324,5 +324,67 @@
       }
     ],
     "mfg_date": "2026-12-01"
+  },
+  {
+    "id": "26121621619",
+    "brand": "호두아이",
+    "name": "호두아이.베베산타맨투맨상하",
+    "price_sale": 32000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-063.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-063.jpg"
+    ],
+    "colors": [
+      {
+        "name": "크림",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
+  },
+  {
+    "id": "26121621620",
+    "brand": "호두아이",
+    "name": "호두아이.베베축구곰맨투맨기모상하",
+    "price_sale": 32000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-064.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-064.jpg"
+    ],
+    "colors": [
+      {
+        "name": "크림",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
   }
 ]

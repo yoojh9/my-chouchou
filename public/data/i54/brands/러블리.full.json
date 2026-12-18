@@ -1013,5 +1013,44 @@
       }
     ],
     "mfg_date": "2026-10-21"
+  },
+  {
+    "id": "26121621569",
+    "brand": "러블리",
+    "name": "러블리.NOA38크리스마스원피스",
+    "price_sale": 40000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-013.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-013.jpg"
+    ],
+    "colors": [
+      {
+        "name": "레드",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      },
+      {
+        "name": "13",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
   }
 ]

@@ -1160,7 +1160,7 @@
         "add_price": 0
       }
     ],
-    "mfg_date": "2026-12-14"
+    "mfg_date": "2026-12-16"
   },
   {
     "id": "26121410063",
@@ -1210,5 +1210,160 @@
       }
     ],
     "mfg_date": "2026-12-14"
+  },
+  {
+    "id": "26121621570",
+    "brand": "마이베베",
+    "name": "마이베베.도트원피스설빔SET",
+    "price_sale": 56000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-014.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-014.jpg"
+    ],
+    "colors": [
+      {
+        "name": "원컬러",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S(돌전후)",
+        "add_price": 0
+      },
+      {
+        "name": "M(3-4세)",
+        "add_price": 0
+      },
+      {
+        "name": "L(4-5세)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
+  },
+  {
+    "id": "26121621572",
+    "brand": "마이베베",
+    "name": "마이베베.상콤설빔SET",
+    "price_sale": 48000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-016.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-016.jpg"
+    ],
+    "colors": [
+      {
+        "name": "연두",
+        "add_price": 0
+      },
+      {
+        "name": "핑크",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S(6-12개월)",
+        "add_price": 0
+      },
+      {
+        "name": "M(12-18개월)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
+  },
+  {
+    "id": "26121621573",
+    "brand": "마이베베",
+    "name": "마이베베.연두남아설빔SET",
+    "price_sale": 52800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-017.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-017.jpg"
+    ],
+    "colors": [
+      {
+        "name": "연두",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S(돌전후)",
+        "add_price": 0
+      },
+      {
+        "name": "M(3-4세)",
+        "add_price": 0
+      },
+      {
+        "name": "L(4-5세)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
+  },
+  {
+    "id": "26121621574",
+    "brand": "마이베베",
+    "name": "마이베베.핑크여아설빔SET",
+    "price_sale": 56000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-018.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-018.jpg"
+    ],
+    "colors": [
+      {
+        "name": "핑크",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S(돌전후)",
+        "add_price": 0
+      },
+      {
+        "name": "M(3-4세)",
+        "add_price": 0
+      },
+      {
+        "name": "L(4-5세)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
+  },
+  {
+    "id": "26121621575",
+    "brand": "마이베베",
+    "name": "마이베베.하트유발레깅스",
+    "price_sale": 12800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1216/mo1216-019.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1216/mo1216-019.jpg"
+    ],
+    "colors": [
+      {
+        "name": "연두",
+        "add_price": 0
+      },
+      {
+        "name": "핑크",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S(6-12개월)",
+        "add_price": 0
+      },
+      {
+        "name": "M(12-18개월)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-16"
   }
 ]
