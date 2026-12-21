@@ -534,5 +534,53 @@
       }
     ],
     "mfg_date": "2026-12-11"
+  },
+  {
+    "id": "26122021614",
+    "brand": "디사이드키즈",
+    "name": "디사이드키즈.기모레전드맨투맨",
+    "price_sale": 38400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1218/mo1218-001.jpg",
+    "colors": [
+      {
+        "name": "먹색",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      },
+      {
+        "name": "13",
+        "add_price": 5000
+      },
+      {
+        "name": "15",
+        "add_price": 5000
+      },
+      {
+        "name": "17",
+        "add_price": 5000
+      },
+      {
+        "name": "19",
+        "add_price": 5000
+      }
+    ],
+    "mfg_date": "2026-12-18"
   }
 ]
