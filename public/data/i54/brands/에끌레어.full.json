@@ -813,5 +813,122 @@
       }
     ],
     "mfg_date": "2026-12-07"
+  },
+  {
+    "id": "26122221538",
+    "brand": "에끌레어",
+    "name": "에끌레어.모크원피스",
+    "price_sale": 59200,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1222/mo1222-004.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1222/mo1222-004.jpg"
+    ],
+    "colors": [
+      {
+        "name": "핑크",
+        "add_price": 0
+      },
+      {
+        "name": "블랙",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS",
+        "add_price": 0
+      },
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      },
+      {
+        "name": "XL",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
+  },
+  {
+    "id": "26122221539",
+    "brand": "에끌레어",
+    "name": "에끌레어.재즈팬츠(헤링본기모스판)",
+    "price_sale": 36800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1222/mo1222-005.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1222/mo1222-005.jpg"
+    ],
+    "colors": [
+      {
+        "name": "베이지",
+        "add_price": 0
+      },
+      {
+        "name": "먹색",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      },
+      {
+        "name": "XL",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
+  },
+  {
+    "id": "26122221540",
+    "brand": "에끌레어",
+    "name": "에끌레어.핑키맨투맨(기모)",
+    "price_sale": 36800,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1222/mo1222-006.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1222/mo1222-006.jpg"
+    ],
+    "colors": [
+      {
+        "name": "원컬러",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      },
+      {
+        "name": "L",
+        "add_price": 0
+      },
+      {
+        "name": "XL",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
   }
 ]

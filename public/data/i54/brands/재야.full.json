@@ -1241,5 +1241,94 @@
       }
     ],
     "mfg_date": "2026-12-17"
+  },
+  {
+    "id": "26122221535",
+    "brand": "재야",
+    "name": "재야.동백세트",
+    "price_sale": 40000,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1222/mo1222-001.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1222/mo1222-001.jpg"
+    ],
+    "colors": [
+      {
+        "name": "레드",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
+  },
+  {
+    "id": "26122221536",
+    "brand": "재야",
+    "name": "재야.파스텔세트",
+    "price_sale": 38400,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1222/mo1222-002.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1222/mo1222-002.jpg"
+    ],
+    "colors": [
+      {
+        "name": "노랑",
+        "add_price": 0
+      },
+      {
+        "name": "민트",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
+  },
+  {
+    "id": "26122221537",
+    "brand": "재야",
+    "name": "재야.플라워세트",
+    "price_sale": 49600,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1222/mo1222-003.jpg",
+    "detail_images": [
+      "https://mamacool.diskn.com/202612/mo1222/mo1222-003.jpg"
+    ],
+    "colors": [
+      {
+        "name": "빨강",
+        "add_price": 0
+      },
+      {
+        "name": "소라",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "S",
+        "add_price": 0
+      },
+      {
+        "name": "M",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
   }
 ]

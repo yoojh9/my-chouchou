@@ -4250,5 +4250,45 @@
       }
     ],
     "mfg_date": "2026-12-08"
+  },
+  {
+    "id": "26122221649",
+    "brand": "오뜨베베",
+    "name": "오뜨베베.기획베어오뜨상하",
+    "price_sale": 25600,
+    "thumbnail_url": "https://www.i54.co.kr/web/product/big/202612/mo1223/mo1223-049.jpg",
+    "colors": [
+      {
+        "name": "네온퍼플",
+        "add_price": 0
+      },
+      {
+        "name": "사파이어블루옐로우",
+        "add_price": 0
+      },
+      {
+        "name": "코랄크림",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "XS(1-2y)",
+        "add_price": 0
+      },
+      {
+        "name": "S(2-3y)",
+        "add_price": 0
+      },
+      {
+        "name": "M(3-4y)",
+        "add_price": 0
+      },
+      {
+        "name": "L(4-5y)",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-23"
   }
 ]

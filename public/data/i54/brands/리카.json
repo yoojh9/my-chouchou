@@ -894,5 +894,145 @@
       }
     ],
     "mfg_date": "2026-12-02"
+  },
+  {
+    "id": "26122210155",
+    "brand": "리카",
+    "name": "리카.족두리",
+    "price_sale": 51200,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/5C1797943428/1_5_6861797943428.jpg",
+    "colors": [
+      {
+        "name": "색동",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "프리",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
+  },
+  {
+    "id": "26122210159",
+    "brand": "리카",
+    "name": "리카.설색동한복",
+    "price_sale": 67200,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/4C1797943427/1_4_3711797943427.jpg",
+    "colors": [
+      {
+        "name": "레드",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "3",
+        "add_price": 0
+      },
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      },
+      {
+        "name": "13",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
+  },
+  {
+    "id": "26122210163",
+    "brand": "리카",
+    "name": "리카.설배자",
+    "price_sale": 38400,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/3C1797943426/1_3_4351797943426.jpg",
+    "colors": [
+      {
+        "name": "아이",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "3",
+        "add_price": 0
+      },
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      },
+      {
+        "name": "13",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
+  },
+  {
+    "id": "26122210167",
+    "brand": "리카",
+    "name": "리카.설남아한복",
+    "price_sale": 51200,
+    "thumbnail_url": "https://img2.kidsvillage.co.kr/2C1797943425/1_2_6061797943425.jpg",
+    "colors": [
+      {
+        "name": "네이비",
+        "add_price": 0
+      }
+    ],
+    "sizes": [
+      {
+        "name": "3",
+        "add_price": 0
+      },
+      {
+        "name": "5",
+        "add_price": 0
+      },
+      {
+        "name": "7",
+        "add_price": 0
+      },
+      {
+        "name": "9",
+        "add_price": 0
+      },
+      {
+        "name": "11",
+        "add_price": 0
+      },
+      {
+        "name": "13",
+        "add_price": 0
+      }
+    ],
+    "mfg_date": "2026-12-22"
   }
 ]
